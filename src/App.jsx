@@ -585,6 +585,7 @@ export default function App() {
                       {sending ? 'Sender …' : 'Send bestilling'}
                     </button>
                     <p className="form-fineprint">Vi tar kontakt for å bekrefte timen. Avbestilling må skje pr. telefon eller e-post minst 24 timer før avtalen.</p>
+                    <p className="form-fineprint">Les hvordan vi behandler opplysningene dine i vår <a href="/personvern" target="_blank" rel="noopener">personvernerklæring</a>.</p>
                   </form>
                 )}
 
@@ -633,7 +634,7 @@ export default function App() {
             </div>
           </div>
         </div>
-        <div className="footer-bottom">© 2026 Langhus Tannklinikk · Langhussenteret 7, 1405 Langhus</div>
+        <div className="footer-bottom">© 2026 Langhus Tannklinikk · Langhussenteret 7, 1405 Langhus · <a href="/personvern" target="_blank" rel="noopener">Personvernerklæring</a></div>
       </footer>
     </div>
   )
